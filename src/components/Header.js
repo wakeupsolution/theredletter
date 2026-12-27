@@ -111,11 +111,9 @@ export default function Header() {
           }
         `}
       >
-
         {/* HEADER CONTENT */}
 
         <div className="relative mx-auto max-w-[1800px] px-5 sm:px-8 lg:px-14">
-
           <div
             className={`
               relative flex items-center justify-between
@@ -128,13 +126,11 @@ export default function Header() {
               }
             `}
           >
-
             {/* ======================================
                 LEFT NAVIGATION
             ====================================== */}
 
             <nav className="hidden items-center gap-9 lg:flex xl:gap-12">
-
               <Link href="/" className={navClass("/")}>
                 Home
               </Link>
@@ -146,7 +142,6 @@ export default function Header() {
               {/* SERVICES DROPDOWN */}
 
               <div className="group relative">
-
                 <button
                   type="button"
                   className={`${navClass("/services")} flex items-center gap-2`}
@@ -178,12 +173,13 @@ export default function Header() {
                     group-hover:opacity-100
                   "
                 >
-                  <div className="
-                    border border-[#B8975A]/35
-                    bg-[#FBF6EE] p-5
-                    shadow-[0_20px_60px_rgba(46,32,34,0.15)]
-                  ">
-
+                  <div
+                    className="
+                      border border-[#B8975A]/35
+                      bg-[#FBF6EE] p-5
+                      shadow-[0_20px_60px_rgba(46,32,34,0.15)]
+                    "
+                  >
                     <p className="mb-4 font-serif text-xl text-[#6E1423]">
                       Explore our little world
                     </p>
@@ -213,22 +209,21 @@ export default function Header() {
                           </p>
                         </div>
 
-                        <span className="
-                          ml-auto text-[#B8975A]
-                          opacity-0 transition-all
-                          group-hover/item:translate-x-1
-                          group-hover/item:opacity-100
-                        ">
+                        <span
+                          className="
+                            ml-auto text-[#B8975A]
+                            opacity-0 transition-all
+                            group-hover/item:translate-x-1
+                            group-hover/item:opacity-100
+                          "
+                        >
                           →
                         </span>
                       </Link>
                     ))}
-
                   </div>
                 </div>
-
               </div>
-
             </nav>
 
             {/* ======================================
@@ -245,14 +240,9 @@ export default function Header() {
                 flex-col items-center justify-center gap-[6px]
                 lg:hidden
 
-                ${
-                  isTransparent
-                    ? "text-white"
-                    : "text-[#6E1423]"
-                }
+                ${isTransparent ? "text-white" : "text-[#6E1423]"}
               `}
             >
-
               <span
                 className={`
                   h-[1.5px] w-7 bg-current
@@ -276,7 +266,6 @@ export default function Header() {
                   }
                 `}
               />
-
             </button>
 
             {/* ======================================
@@ -303,28 +292,24 @@ export default function Header() {
 
                 transition-all duration-700
 
-                ${
-                  isTransparent
-                    ? "bg-transparent"
-                    : "bg-[#FBF6EE]"
-                }
+                ${isTransparent ? "bg-transparent" : "bg-[#FBF6EE]"}
               `}
             >
-
               {/* CENTRE LOGO */}
 
-              <div className={`
-                relative z-10
-                mt-[-5px]
+              <div
+                className={`
+                  relative z-10
+                  mt-[-5px]
 
-                h-[90px] w-[180px]
-                sm:h-[100px] sm:w-[195px]
-                lg:h-[110px] lg:w-[215px]
+                  h-[90px] w-[180px]
+                  sm:h-[100px] sm:w-[195px]
+                  lg:h-[110px] lg:w-[215px]
 
-                transition-transform duration-700
-                ${scrolled ? "scale-90" : "scale-100"}
-              `}>
-
+                  transition-transform duration-700
+                  ${scrolled ? "scale-90" : "scale-100"}
+                `}
+              >
                 {/* WHITE LOGO */}
 
                 <Image
@@ -362,23 +347,75 @@ export default function Header() {
                     }
                   `}
                 />
-
               </div>
-
             </Link>
 
             {/* ======================================
-                RIGHT CTA BUTTON
+                RIGHT CTA BUTTONS
             ====================================== */}
 
-            <div className="hidden lg:block">
+            <div className="hidden items-center gap-3 lg:flex">
+              {/* SHOP NOW BUTTON */}
+
+              <Link
+                href="https://user.theredletterclub.in/"
+                className={`
+                  group relative flex items-center gap-3
+                  overflow-hidden border
+                  px-6 py-4 xl:px-7
+
+                  text-[10px] uppercase tracking-[2px]
+                  transition-all duration-500
+
+                  ${
+                    isTransparent
+                      ? "border-[#B8975A]/70 text-white"
+                      : "border-[#B8975A] text-[#6E1423]"
+                  }
+                `}
+              >
+                {/* HOVER BACKGROUND */}
+
+                <span
+                  className="
+                    absolute inset-0
+                    -translate-x-full
+                    bg-[#B8975A]
+                    transition-transform duration-500
+                    group-hover:translate-x-0
+                  "
+                />
+
+                <span
+                  className="
+                    relative z-10
+                    transition-colors duration-500
+                    group-hover:text-[#2E2022]
+                  "
+                >
+                  Shop Now
+                </span>
+
+                <span
+                  className="
+                    relative z-10
+                    transition-all duration-300
+                    group-hover:translate-x-1
+                    group-hover:text-[#2E2022]
+                  "
+                >
+                  ↗
+                </span>
+              </Link>
+
+              {/* JOIN MAIL CLUB BUTTON */}
 
               <Link
                 href="/services/mail-club"
                 className={`
-                  group relative flex items-center gap-4
+                  group relative flex items-center gap-3
                   overflow-hidden border
-                  px-6 py-4 xl:px-8
+                  px-6 py-4 xl:px-7
 
                   text-[10px] uppercase tracking-[2px]
                   transition-all duration-500
@@ -390,48 +427,49 @@ export default function Header() {
                   }
                 `}
               >
-
                 {/* HOVER BACKGROUND */}
 
-                <span className="
-                  absolute inset-0
-                  -translate-x-full
-                  bg-[#6E1423]
-                  transition-transform duration-500
-                  group-hover:translate-x-0
-                " />
+                <span
+                  className="
+                    absolute inset-0
+                    -translate-x-full
+                    bg-[#6E1423]
+                    transition-transform duration-500
+                    group-hover:translate-x-0
+                  "
+                />
 
-                <span className="
-                  relative z-10
-                  transition-colors duration-500
-                  group-hover:text-white
-                ">
+                <span
+                  className="
+                    relative z-10
+                    transition-colors duration-500
+                    group-hover:text-white
+                  "
+                >
                   Join the Mail Club
                 </span>
 
-                <span className="
-                  relative z-10
-                  transition-all duration-300
-                  group-hover:translate-x-2
-                  group-hover:text-white
-                ">
+                <span
+                  className="
+                    relative z-10
+                    transition-all duration-300
+                    group-hover:translate-x-2
+                    group-hover:text-white
+                  "
+                >
                   →
                 </span>
-
               </Link>
-
             </div>
-
           </div>
-
         </div>
 
-        {/* ======================================
+        {/* ==========================================
             GOLD HORIZONTAL LINES
 
             Separate left and right lines.
             Nothing passes behind the logo.
-        ====================================== */}
+        ========================================== */}
 
         <div
           className={`
@@ -441,7 +479,6 @@ export default function Header() {
             ${isTransparent ? "opacity-100" : "opacity-60"}
           `}
         >
-
           {/* LEFT GOLD LINE */}
 
           <span
@@ -467,9 +504,7 @@ export default function Header() {
               width: "calc(50% - 145px)",
             }}
           />
-
         </div>
-
       </header>
 
       {/* ==========================================
@@ -490,27 +525,28 @@ export default function Header() {
           }
         `}
       >
-
-        <div className="
-          flex h-full flex-col
-          overflow-y-auto
-          px-8 pb-10 pt-36
-        ">
-
+        <div
+          className="
+            flex h-full flex-col
+            overflow-y-auto
+            px-8 pb-10 pt-36
+          "
+        >
           {/* MOBILE TAGLINE */}
 
-          <p className="
-            mb-8 text-[10px]
-            uppercase tracking-[5px]
-            text-[#B8975A]
-          ">
+          <p
+            className="
+              mb-8 text-[10px]
+              uppercase tracking-[5px]
+              text-[#B8975A]
+            "
+          >
             Art · Letters · Stories · You
           </p>
 
           {/* MOBILE NAVIGATION */}
 
           <nav className="flex flex-col">
-
             <Link
               href="/"
               onClick={closeMenu}
@@ -572,7 +608,6 @@ export default function Header() {
                 }
               `}
             >
-
               {services.map((service) => (
                 <Link
                   key={service.href}
@@ -593,23 +628,43 @@ export default function Header() {
                   </span>
                 </Link>
               ))}
-
             </div>
-
           </nav>
 
-          {/* MOBILE CTA */}
+          {/* MOBILE SHOP NOW BUTTON */}
+
+          <Link
+            href="https://user.theredletterclub.in/"
+            onClick={closeMenu}
+            className="
+              mt-10 flex items-center justify-between
+              border border-[#6E1423]
+              px-7 py-5
+              text-sm uppercase tracking-[2px]
+              text-[#6E1423]
+              transition-all duration-300
+              hover:bg-[#6E1423] hover:text-white
+            "
+          >
+            Shop Now
+
+            <span className="text-xl">↗</span>
+          </Link>
+
+          {/* MOBILE JOIN MAIL CLUB BUTTON */}
 
           <Link
             href="/services/mail-club"
             onClick={closeMenu}
             className="
-              mt-10 flex items-center
+              mt-3 flex items-center
               justify-between
               bg-[#6E1423]
               px-7 py-5
               text-sm uppercase tracking-[2px]
               text-white
+              transition-all duration-300
+              hover:bg-[#4D0C19]
             "
           >
             Join the Mail Club
@@ -621,16 +676,16 @@ export default function Header() {
 
           {/* MOBILE FOOTER TEXT */}
 
-          <p className="
-            mt-auto pt-12
-            text-center font-serif
-            text-lg italic text-[#B8975A]
-          ">
+          <p
+            className="
+              mt-auto pt-12
+              text-center font-serif
+              text-lg italic text-[#B8975A]
+            "
+          >
             A little world in every envelope
           </p>
-
         </div>
-
       </div>
     </>
   );
