@@ -1,26 +1,734 @@
+
 @import "tailwindcss";
 
+/* =====================================
+   RED LETTER CLUB - BRAND THEME
+===================================== */
+
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --background: #FBF6EE;
+  --foreground: #2E2022;
+
+  --ivory: #FBF6EE;
+  --maroon: #6E1423;
+  --blush: #EBCFC9;
+  --gold: #B8975A;
+  --ink: #2E2022;
 }
 
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
+
   --font-sans: var(--font-geist-sans);
   --font-mono: var(--font-geist-mono);
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+/* =====================================
+   GLOBAL STYLES
+===================================== */
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
+  background: var(--ivory);
+  color: var(--ink);
   font-family: Arial, Helvetica, sans-serif;
+}
+
+/* =====================================
+   RED LETTER CLUB PRELOADER
+===================================== */
+
+.rlc-preloader {
+  position: fixed;
+  inset: 0;
+  z-index: 999999;
+
+  width: 100%;
+  height: 100vh;
+  height: 100dvh;
+
+  overflow: hidden;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background:
+    radial-gradient(
+      circle at 50% 45%,
+      #922D3E 0%,
+      #6E1423 48%,
+      #430B17 100%
+    );
+
+  isolation: isolate;
+  opacity: 1;
+
+  transition:
+    opacity 1.1s ease,
+    visibility 1.1s ease;
+}
+
+.rlc-preloader-exit {
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+}
+
+/* =====================================
+   BACKGROUND GLOW
+===================================== */
+
+.rlc-background-glow {
+  position: absolute;
+
+  width: 650px;
+  height: 650px;
+
+  background: radial-gradient(
+    circle,
+    rgba(235, 207, 201, 0.22) 0%,
+    rgba(184, 151, 90, 0.12) 40%,
+    transparent 70%
+  );
+
+  border-radius: 50%;
+
+  top: 50%;
+  left: 50%;
+
+  transform: translate(-50%, -50%);
+
+  animation: rlc-glow 8s ease-in-out infinite alternate;
+
+  z-index: -1;
+}
+
+.glow-two {
+  width: 450px;
+  height: 450px;
+
+  background: radial-gradient(
+    circle,
+    rgba(184, 151, 90, 0.17),
+    transparent 70%
+  );
+
+  animation-delay: 2s;
+}
+
+/* =====================================
+   BACKGROUND RINGS
+===================================== */
+
+.rlc-orbit {
+  position: absolute;
+
+  top: 50%;
+  left: 50%;
+
+  border: 1px solid rgba(184, 151, 90, 0.25);
+
+  border-radius: 50%;
+
+  transform: translate(-50%, -50%);
+
+  pointer-events: none;
+}
+
+.orbit-one {
+  width: 350px;
+  height: 350px;
+
+  animation: rlc-orbit-pulse 7s ease-in-out infinite;
+}
+
+.orbit-two {
+  width: 480px;
+  height: 480px;
+
+  animation: rlc-orbit-pulse 9s ease-in-out infinite reverse;
+}
+
+.orbit-three {
+  width: 620px;
+  height: 620px;
+
+  border-color: rgba(235, 207, 201, 0.12);
+
+  animation: rlc-orbit-pulse 11s ease-in-out infinite;
+}
+
+/* =====================================
+   FLOATING PARTICLES
+===================================== */
+
+.rlc-particle {
+  position: absolute;
+
+  display: block;
+
+  background: rgba(184, 151, 90, 0.9);
+
+  border-radius: 50%;
+
+  box-shadow:
+    0 0 8px rgba(184, 151, 90, 0.7),
+    0 0 18px rgba(235, 207, 201, 0.3);
+
+  animation: rlc-float linear infinite;
+
+  pointer-events: none;
+}
+
+/* =====================================
+   MAIN CONTENT
+===================================== */
+
+.rlc-loader-content {
+  position: relative;
+
+  width: 100%;
+  max-width: 450px;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+  padding: 25px;
+
+  z-index: 5;
+}
+
+/* =====================================
+   ENVELOPE
+===================================== */
+
+.rlc-envelope-wrapper {
+  position: relative;
+
+  width: 312px;
+  height: 308px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  animation: rlc-envelope-entrance 1.5s
+    cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.rlc-envelope-gif {
+  width: 100%;
+  height: 100%;
+
+  object-fit: contain;
+
+  display: block;
+
+  position: relative;
+  z-index: 2;
+
+  filter: drop-shadow(
+    0 15px 25px rgba(30, 5, 10, 0.35)
+  );
+}
+
+/* =====================================
+   LIGHT RING
+===================================== */
+
+.rlc-light-ring {
+  position: absolute;
+
+  width: 340px;
+  height: 340px;
+
+  border-radius: 50%;
+
+  border: 1px solid rgba(184, 151, 90, 0.4);
+
+  box-shadow:
+    0 0 40px rgba(184, 151, 90, 0.16),
+    inset 0 0 35px rgba(235, 207, 201, 0.1);
+
+  animation: rlc-ring-breathe 5s ease-in-out infinite;
+}
+
+/* =====================================
+   BRAND TEXT
+===================================== */
+
+.rlc-brand-text {
+  text-align: center;
+
+  margin-top: 18px;
+
+  animation: rlc-text-entrance 1.8s ease both;
+}
+
+.rlc-brand-text h1 {
+  font-family: Georgia, serif;
+
+  font-size: 21px;
+
+  font-weight: 500;
+
+  letter-spacing: 5px;
+
+  color: var(--ivory);
+
+  margin: 0;
+}
+
+.rlc-brand-text p {
+  font-size: 9px;
+
+  letter-spacing: 3px;
+
+  color: var(--blush);
+
+  margin-top: 13px;
+}
+
+/* =====================================
+   PROGRESS BAR
+===================================== */
+
+.rlc-progress-container {
+  width: 210px;
+
+  margin-top: 35px;
+
+  animation: rlc-text-entrance 2s ease both;
+}
+
+.rlc-progress-track {
+  width: 100%;
+  height: 2px;
+
+  background: rgba(251, 246, 238, 0.25);
+
+  overflow: hidden;
+
+  border-radius: 10px;
+}
+
+.rlc-progress-fill {
+  height: 100%;
+
+  background: var(--gold);
+
+  border-radius: 10px;
+
+  transition: width 0.35s ease;
+
+  box-shadow: 0 0 10px rgba(184, 151, 90, 0.7);
+}
+
+.rlc-loading-info {
+  display: flex;
+  justify-content: space-between;
+
+  margin-top: 12px;
+
+  font-size: 8px;
+
+  letter-spacing: 1.5px;
+
+  color: var(--ivory);
+}
+
+/* =====================================
+   BOTTOM TEXT
+===================================== */
+
+.rlc-bottom-decoration {
+  position: absolute;
+
+  bottom: 35px;
+
+  width: 100%;
+
+  text-align: center;
+
+  font-size: 8px;
+
+  letter-spacing: 3px;
+
+  color: var(--gold);
+}
+
+/* =====================================
+   ANIMATIONS
+===================================== */
+
+@keyframes rlc-glow {
+  from {
+    transform: translate(-50%, -50%) scale(0.9);
+    opacity: 0.65;
+  }
+
+  to {
+    transform: translate(-50%, -50%) scale(1.2);
+    opacity: 1;
+  }
+}
+
+@keyframes rlc-orbit-pulse {
+  0%, 100% {
+    transform: translate(-50%, -50%) scale(0.96);
+    opacity: 0.45;
+  }
+
+  50% {
+    transform: translate(-50%, -50%) scale(1.06);
+    opacity: 1;
+  }
+}
+
+@keyframes rlc-ring-breathe {
+  0%, 100% {
+    transform: scale(0.96);
+    opacity: 0.4;
+  }
+
+  50% {
+    transform: scale(1.06);
+    opacity: 0.85;
+  }
+}
+
+@keyframes rlc-float {
+  0% {
+    transform: translate3d(0, 0, 0);
+    opacity: 0;
+  }
+
+  20% {
+    opacity: 0.8;
+  }
+
+  50% {
+    transform: translate3d(15px, -35px, 0);
+    opacity: 0.65;
+  }
+
+  80% {
+    opacity: 0.5;
+  }
+
+  100% {
+    transform: translate3d(-10px, -80px, 0);
+    opacity: 0;
+  }
+}
+
+@keyframes rlc-envelope-entrance {
+  0% {
+    opacity: 0;
+    transform: translateY(35px) scale(0.88);
+  }
+
+  100% {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes rlc-text-entrance {
+  0% {
+    opacity: 0;
+    transform: translateY(15px);
+  }
+
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* =====================================
+   MOBILE RESPONSIVE
+===================================== */
+
+@media (max-width: 600px) {
+  .rlc-envelope-wrapper {
+    width: min(78vw, 312px);
+    height: auto;
+    aspect-ratio: 312 / 308;
+  }
+
+  .rlc-light-ring {
+    width: 85vw;
+    height: 85vw;
+    max-width: 340px;
+    max-height: 340px;
+  }
+
+  .orbit-one {
+    width: 85vw;
+    height: 85vw;
+  }
+
+  .orbit-two {
+    width: 115vw;
+    height: 115vw;
+  }
+
+  .orbit-three {
+    width: 145vw;
+    height: 145vw;
+  }
+
+  .rlc-brand-text h1 {
+    font-size: 17px;
+    letter-spacing: 3px;
+  }
+
+  .rlc-brand-text p {
+    font-size: 8px;
+    letter-spacing: 2px;
+  }
+
+  .rlc-bottom-decoration {
+    bottom: 22px;
+    font-size: 7px;
+    letter-spacing: 2px;
+  }
+}
+
+/* Small iPhones */
+
+@media (max-width: 375px) {
+  .rlc-envelope-wrapper {
+    width: 75vw;
+  }
+
+  .rlc-brand-text h1 {
+    font-size: 15px;
+  }
+
+  .rlc-progress-container {
+    width: 180px;
+  }
+}
+
+/* =====================================
+   REDUCED MOTION
+===================================== */
+
+@media (prefers-reduced-motion: reduce) {
+  .rlc-preloader *,
+  .rlc-preloader *::before,
+  .rlc-preloader *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+  }
+}
+
+
+/* =================================
+   RED LETTER CLUB - HERO ANIMATIONS
+================================= */
+
+@keyframes heroReveal {
+  from {
+    opacity: 0;
+    transform: translateY(35px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.hero-title {
+  animation: heroReveal 1.2s ease-out both;
+}
+
+.hero-reveal {
+  animation: heroReveal 1s ease-out both;
+  animation-delay: 0.35s;
+}
+
+/* Accessibility */
+@media (prefers-reduced-motion: reduce) {
+  .hero-title,
+  .hero-reveal {
+    animation: none;
+  }
+}
+
+@keyframes heroReveal {
+  from {
+    opacity: 0;
+    transform: translateY(35px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero-title,
+  .hero-reveal {
+    animation: none !important;
+  }
+}
+
+/* =========================================
+   RED LETTER CLUB - BACKGROUND ANIMATIONS
+========================================= */
+
+@keyframes paperDrift {
+  0%, 100% {
+    transform: translate3d(0, 0, 0) rotate(0deg);
+  }
+  50% {
+    transform: translate3d(18px, -25px, 0) rotate(5deg);
+  }
+}
+
+@keyframes goldParticle {
+  0% {
+    transform: translateY(30px) scale(0.5);
+    opacity: 0;
+  }
+  20% {
+    opacity: 0.7;
+  }
+  80% {
+    opacity: 0.5;
+  }
+  100% {
+    transform: translateY(-180px) scale(1.2);
+    opacity: 0;
+  }
+}
+
+@keyframes postalRotate {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes softGlow {
+  0%, 100% {
+    opacity: 0.3;
+    transform: scale(0.9);
+  }
+  50% {
+    opacity: 0.7;
+    transform: scale(1.1);
+  }
+}
+
+@keyframes paperFloat {
+  0%, 100% {
+    transform: translateY(0) rotate(-2deg);
+  }
+  50% {
+    transform: translateY(-13px) rotate(1deg);
+  }
+}
+
+@keyframes paperFloatReverse {
+  0%, 100% {
+    transform: translateY(0) rotate(2deg);
+  }
+  50% {
+    transform: translateY(14px) rotate(-2deg);
+  }
+}
+
+@keyframes lightSweep {
+  0% {
+    transform: translateX(-120%) rotate(15deg);
+  }
+  100% {
+    transform: translateX(220%) rotate(15deg);
+  }
+}
+
+@keyframes envelopeOrbit {
+  0%, 100% {
+    transform: translateY(0) rotate(-3deg);
+  }
+  50% {
+    transform: translateY(-10px) rotate(3deg);
+  }
+}
+
+@keyframes stampPulse {
+  0%, 100% {
+    box-shadow: 0 0 0 0 rgba(184, 151, 90, 0);
+  }
+  50% {
+    box-shadow: 0 0 25px 3px rgba(184, 151, 90, 0.13);
+  }
+}
+
+.paper-drift {
+  animation: paperDrift 12s ease-in-out infinite;
+}
+
+.gold-particle {
+  animation: goldParticle 9s ease-in-out infinite;
+}
+
+.postal-rotate {
+  animation: postalRotate 55s linear infinite;
+}
+
+.soft-glow {
+  animation: softGlow 8s ease-in-out infinite;
+}
+
+.paper-float {
+  animation: paperFloat 7s ease-in-out infinite;
+}
+
+.paper-float-reverse {
+  animation: paperFloatReverse 9s ease-in-out infinite;
+}
+
+.light-sweep {
+  animation: lightSweep 12s ease-in-out infinite;
+}
+
+.envelope-orbit {
+  animation: envelopeOrbit 8s ease-in-out infinite;
+}
+
+.stamp-pulse {
+  animation: stampPulse 6s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .paper-drift,
+  .gold-particle,
+  .postal-rotate,
+  .soft-glow,
+  .paper-float,
+  .paper-float-reverse,
+  .light-sweep,
+  .envelope-orbit,
+  .stamp-pulse {
+    animation: none !important;
+  }
 }
