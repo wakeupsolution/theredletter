@@ -87,7 +87,7 @@ const faqs = [
   {
     question: "Are the art prints original designs?",
     answer:
-      "The collection features artwork and designs created with love by Pree for The Red Letter Club.",
+      "The collection features artwork and designs created by Pree for The Red Letter Club.",
   },
   {
     question: "Can I frame the art prints?",
@@ -552,14 +552,12 @@ export default function ArtPrintsPage() {
           <div>
 
             <p className="mb-6 text-[10px] uppercase tracking-[5px] text-[#C9AD78]">
-              A thoughtful little gift
+              A thoughtful gift
             </p>
 
             <h2 className="font-serif text-4xl leading-tight text-[#FBF6EE] sm:text-5xl md:text-6xl">
-              Give someone
-              <br />
-              a little
-              <br />
+              Give someone a 
+           <br/>
               <span className="italic text-[#D9BE88]">
                 piece of art.
               </span>
@@ -595,9 +593,6 @@ export default function ArtPrintsPage() {
                     ❀
                   </span>
 
-                  <h3 className="mt-6 font-serif text-3xl italic text-[#6E1423]">
-                    Just because.
-                  </h3>
 
                   <p className="mt-4 text-[9px] uppercase tracking-[4px] text-[#B8975A]">
                     A little gift from the heart
@@ -625,7 +620,7 @@ export default function ArtPrintsPage() {
           <div className="mb-14 text-center">
 
             <p className="mb-5 text-[10px] uppercase tracking-[5px] text-[#B8975A]">
-              A few little answers
+              A few answers
             </p>
 
             <h2 className="font-serif text-4xl text-[#6E1423] sm:text-5xl">
@@ -675,9 +670,7 @@ export default function ArtPrintsPage() {
 
         <div className="relative z-10 mx-auto max-w-[800px]">
 
-          <p className="mb-6 text-[10px] uppercase tracking-[5px] text-[#C9AD78]">
-            Find your favourite little print
-          </p>
+          
 
           <h2 className="font-serif text-4xl leading-tight text-[#FBF6EE] sm:text-5xl md:text-6xl">
             Make room for
@@ -688,7 +681,7 @@ export default function ArtPrintsPage() {
           </h2>
 
           <p className="mx-auto mt-8 max-w-xl font-serif text-lg leading-9 text-[#FBF6EE]/75">
-            Bring home a little piece of creativity.
+            Bring home a piece of creativity.
             Find an artwork that feels like you.
           </p>
 

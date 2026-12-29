@@ -22,7 +22,7 @@ export default function Footer() {
           <div>
 
             <h3 className="mb-6 font-serif text-xl text-[#6E1423]">
-              A Little About Us
+               About Us
             </h3>
 
             <p className="text-sm leading-7 text-[#2E2022]/75">
@@ -96,7 +96,7 @@ export default function Footer() {
 
             <p className="mb-5 text-sm leading-7 text-[#2E2022]/75">
               A monthly dose of happy mail, filled with
-              little stories, beautiful illustrations and
+               stories, beautiful illustrations and
               thoughtful paper surprises.
             </p>
 
@@ -123,7 +123,7 @@ export default function Footer() {
             </h3>
 
             <p className="mb-5 text-sm leading-7 text-[#2E2022]/75">
-              Have a question, a little idea or simply want
+              Have a question, idea or simply want
               to say hello? We'd love to hear from you.
             </p>
 
