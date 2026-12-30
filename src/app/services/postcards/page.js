@@ -10,7 +10,6 @@ const postcards = [
     category: "Everyday Collection",
     description:
       "A little reminder to notice the beautiful things hidden in ordinary days.",
-    image: "/images/postcards/postcard-1.jpg",
     label: "A LITTLE REMINDER",
   },
   {
@@ -19,7 +18,6 @@ const postcards = [
     category: "Botanical Collection",
     description:
       "Delicate floral illustrations for the people who make life bloom.",
-    image: "/images/postcards/postcard-2.jpg",
     label: "BOTANICAL",
   },
   {
@@ -28,7 +26,6 @@ const postcards = [
     category: "Travel Collection",
     description:
       "A tiny escape to somewhere lovely, captured on a beautiful piece of paper.",
-    image: "/images/postcards/postcard-3.jpg",
     label: "POSTCARDS FROM AFAR",
   },
   {
@@ -37,7 +34,6 @@ const postcards = [
     category: "Friendship Collection",
     description:
       "A thoughtful little way to tell someone they are loved and remembered.",
-    image: "/images/postcards/postcard-4.jpg",
     label: "MADE WITH LOVE",
   },
   {
@@ -46,7 +42,6 @@ const postcards = [
     category: "Slow Living Collection",
     description:
       "For slow mornings, warm cups of tea and moments worth remembering.",
-    image: "/images/postcards/postcard-5.jpg",
     label: "SLOW LIVING",
   },
   {
@@ -55,7 +50,6 @@ const postcards = [
     category: "Little Notes Collection",
     description:
       "Because sometimes a few handwritten words can mean everything.",
-    image: "/images/postcards/postcard-6.jpg",
     label: "A NOTE FOR YOU",
   },
 ];
@@ -400,100 +394,198 @@ export default function PostcardsPage() {
         </div>
       </section>
 
-      {/* INTRODUCTION */}
-      <section className="px-6 py-24 md:px-12 md:py-32">
-        <div className="mx-auto max-w-4xl text-center">
-          <span className="text-[10px] uppercase tracking-[0.35em] text-[#A9875C]">
-            The joy of sending something real
-          </span>
+{/* INTRODUCTION */}
+<section className="px-6 py-24 md:px-12 md:py-32">
+  <div className="mx-auto max-w-4xl text-center">
 
-          <h2 className="mt-6 font-serif text-4xl leading-tight text-[#6C0719] md:text-6xl">
-            Not just a postcard.
-            <br />
-            <span className="italic">A little piece of you.</span>
-          </h2>
+    <span className="text-[10px] uppercase tracking-[0.35em] text-[#A9875C]">
+      Art you can mail, gift, and hold onto
+    </span>
 
-          <div className="mx-auto my-8 h-px w-16 bg-[#C9AD78]" />
+    <h2 className="mt-6 font-serif text-4xl leading-tight text-[#6C0719] md:text-6xl">
+      The Perfect Gift
+      <br />
+      <span className="italic">& Lasting Keepsake</span>
+    </h2>
 
-          <p className="mx-auto max-w-2xl text-sm leading-8 text-[#705C55] md:text-base">
-            Remember the excitement of receiving something in the post?
-            The little details, the handwritten words and the feeling of
-            knowing someone thought of you. Our postcards bring back a little
-            of that magic, one beautiful card at a time.
-          </p>
-        </div>
-      </section>
+    <div className="mx-auto my-8 h-px w-16 bg-[#C9AD78]" />
 
-      {/* COLLECTION */}
-      <section
-        id="postcard-collection"
-        className="bg-[#F2E8D0]/60 px-6 py-24 md:px-12 md:py-28"
-      >
-        <div className="mx-auto max-w-7xl">
-          <div className="mb-14 flex flex-col justify-between gap-5 md:flex-row md:items-end">
-            <div>
-              <span className="text-[10px] uppercase tracking-[0.35em] text-[#A9875C]">
-                Little things to collect
+    <p className="mx-auto max-w-2xl text-sm leading-8 text-[#705C55] md:text-base">
+      A postcard is pocket-sized art on sturdy stock. People have collected
+      them for over a century—and today, modern art fans trade and gather
+      artist series, color studies, and seasonal drops just like prints.
+    </p>
+
+    <p className="mx-auto mt-6 max-w-2xl text-sm leading-8 text-[#705C55] md:text-base">
+      In a world of fleeting screens, a physical piece of art you can hold
+      feels special. Mail it to a friend, slip it into a birthday present,
+      or gift a curated stack—it’s an effortless, meaningful gift for anyone
+      who loves design. And long after it’s received, it lives on as a
+      keepsake: framed on a desk, pinned to an inspiration board, tucked
+      into a journal, or saved in a collection for years to come.
+    </p>
+
+  </div>
+</section>
+
+
+   {/* =====================================
+    POSTCARD COLLECTION
+===================================== */}
+
+<section
+  id="postcard-collection"
+  className="relative overflow-hidden bg-[#F2E8D0]/60 px-6 py-24 md:px-12 md:py-32"
+>
+  {/* Background Decorations */}
+  <div className="pointer-events-none absolute -right-32 top-20 h-80 w-80 rounded-full border border-[#B8975A]/20" />
+
+  <div className="relative mx-auto max-w-7xl">
+
+    {/* SECTION HEADING */}
+    <div className="mb-16 text-center">
+
+      <span className="text-[10px] uppercase tracking-[0.35em] text-[#A9875C]">
+        Little things to collect
+      </span>
+
+      <h2 className="mt-5 font-serif text-4xl text-[#6C0719] md:text-6xl">
+        The postcard collection
+      </h2>
+
+      <div className="mx-auto my-8 h-px w-16 bg-[#C9AD78]" />
+
+      <p className="mx-auto mt-5 max-w-lg text-sm leading-7 text-[#705C55]">
+        Each design carries its own little story. Find one that speaks
+        to you or someone you love.
+      </p>
+
+    </div>
+
+    {/* POSTCARD GRID */}
+    <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+
+      {postcards.map((card, index) => (
+
+        <article
+          key={card.number}
+          className="group relative overflow-hidden border border-[#C9AD78]/40 bg-[#FBF6EE] p-7 transition-all duration-500 hover:-translate-y-2 hover:border-[#B8975A] hover:shadow-[0_20px_45px_rgba(46,32,34,0.10)]"
+        >
+
+          {/* TOP INFORMATION */}
+          <div className="flex items-center justify-between">
+
+            <span className="font-serif text-sm text-[#B8975A]">
+              No. {card.number}
+            </span>
+
+            <span className="border border-[#C9AD78]/60 px-3 py-2 text-[8px] uppercase tracking-[2px] text-[#6C0719]">
+              {card.label}
+            </span>
+
+          </div>
+
+          {/* SVG ILLUSTRATION */}
+          <div className="relative my-8 flex h-48 items-center justify-center overflow-hidden bg-[#F2E8D0]/50">
+
+            {/* Decorative Circles */}
+            <div className="absolute h-36 w-36 rounded-full border border-[#B8975A]/30 transition-transform duration-700 group-hover:scale-125" />
+
+            <div className="absolute h-28 w-28 rounded-full border border-[#B8975A]/20" />
+
+            {/* Little Moments - Sparkles */}
+            {index === 0 && (
+              <svg viewBox="0 0 100 100" className="relative h-20 w-20 text-[#8B7148]" fill="none">
+                <path d="M50 8L56 42L90 50L56 58L50 92L44 58L10 50L44 42L50 8Z" stroke="currentColor" strokeWidth="1.5"/>
+                <path d="M78 12V28M70 20H86M20 72V84M14 78H26" stroke="currentColor" strokeWidth="1.5"/>
+                <circle cx="25" cy="25" r="3" fill="currentColor"/>
+                <circle cx="80" cy="75" r="3" fill="currentColor"/>
+              </svg>
+            )}
+
+            {/* Botanical - Flower */}
+            {index === 1 && (
+              <svg viewBox="0 0 100 100" className="relative h-20 w-20 text-[#8B7148]" fill="none">
+                <path d="M50 45C35 25 43 12 50 12C57 12 65 25 50 45Z" stroke="currentColor" strokeWidth="1.5"/>
+                <path d="M50 45C70 30 85 39 82 48C79 58 63 59 50 45Z" stroke="currentColor" strokeWidth="1.5"/>
+                <path d="M50 45C65 65 57 83 48 82C38 81 37 62 50 45Z" stroke="currentColor" strokeWidth="1.5"/>
+                <path d="M50 45C30 60 15 51 18 42C21 32 37 31 50 45Z" stroke="currentColor" strokeWidth="1.5"/>
+                <circle cx="50" cy="45" r="6" fill="currentColor"/>
+                <path d="M50 83V96M50 88C37 77 29 85 36 92" stroke="currentColor" strokeWidth="1.5"/>
+              </svg>
+            )}
+
+            {/* Travel - Globe */}
+            {index === 2 && (
+              <svg viewBox="0 0 100 100" className="relative h-20 w-20 text-[#8B7148]" fill="none">
+                <circle cx="50" cy="50" r="34" stroke="currentColor" strokeWidth="1.5"/>
+                <path d="M16 50H84M50 16C35 31 35 69 50 84M50 16C65 31 65 69 50 84M21 33H79M21 67H79" stroke="currentColor" strokeWidth="1.3"/>
+                <path d="M70 15L74 6L78 15L87 19L78 23L74 32L70 23L61 19L70 15Z" stroke="currentColor" strokeWidth="1.2"/>
+              </svg>
+            )}
+
+            {/* Friendship - Heart */}
+            {index === 3 && (
+              <svg viewBox="0 0 100 100" className="relative h-20 w-20 text-[#8B7148]" fill="none">
+                <path d="M50 83L17 52C-1 30 25 9 43 27L50 35L57 27C75 9 101 30 83 52L50 83Z" stroke="currentColor" strokeWidth="1.7"/>
+                <path d="M18 13L22 22L31 26L22 30L18 39L14 30L5 26L14 22L18 13Z" stroke="currentColor" strokeWidth="1.2"/>
+                <path d="M80 69L83 76L90 79L83 82L80 89L77 82L70 79L77 76L80 69Z" stroke="currentColor" strokeWidth="1.2"/>
+              </svg>
+            )}
+
+            {/* Quiet Days - Tea Cup */}
+            {index === 4 && (
+              <svg viewBox="0 0 100 100" className="relative h-20 w-20 text-[#8B7148]" fill="none">
+                <path d="M20 42H70V65C70 78 60 85 45 85C30 85 20 78 20 65V42Z" stroke="currentColor" strokeWidth="1.5"/>
+                <path d="M70 48H77C91 48 91 69 70 69M20 90H75" stroke="currentColor" strokeWidth="1.5"/>
+                <path d="M35 32C25 21 42 17 35 7M50 32C40 21 57 17 50 7M65 32C55 21 72 17 65 7" stroke="currentColor" strokeWidth="1.5"/>
+              </svg>
+            )}
+
+            {/* A Note for You - Envelope */}
+            {index === 5 && (
+              <svg viewBox="0 0 100 100" className="relative h-20 w-20 text-[#8B7148]" fill="none">
+                <rect x="12" y="28" width="76" height="48" rx="2" stroke="currentColor" strokeWidth="1.5"/>
+                <path d="M13 30L50 57L87 30M13 75L39 53M87 75L61 53" stroke="currentColor" strokeWidth="1.5"/>
+                <path d="M50 12C50 12 42 20 42 23C42 27 46 30 50 30C54 30 58 27 58 23C58 20 50 12 50 12Z" stroke="currentColor" strokeWidth="1.2"/>
+              </svg>
+            )}
+
+          </div>
+
+          {/* CARD CONTENT */}
+          <div className="border-t border-[#C9AD78]/40 pt-6">
+
+            <p className="text-[9px] uppercase tracking-[3px] text-[#A9875C]">
+              {card.category}
+            </p>
+
+            <div className="mt-3 flex items-center justify-between gap-3">
+
+              <h3 className="font-serif text-2xl text-[#6C0719]">
+                {card.title}
+              </h3>
+
+              <span className="text-xl text-[#A9875C] transition-transform duration-300 group-hover:translate-x-1 group-hover:-translate-y-1">
+                ↗
               </span>
-              <h2 className="mt-4 font-serif text-4xl text-[#6C0719] md:text-6xl">
-                The postcard collection
-              </h2>
+
             </div>
 
-            <p className="max-w-sm text-sm leading-7 text-[#705C55]">
-              Each design carries its own little story. Find one that speaks
-              to you or someone you love.
+            <p className="mt-4 text-sm leading-7 text-[#705C55]">
+              {card.description}
             </p>
+
           </div>
 
-          <div className="grid gap-x-7 gap-y-12 sm:grid-cols-2 lg:grid-cols-3">
-            {postcards.map((card) => (
-              <article key={card.number} className="postcard-card group">
-                <div className="relative aspect-[4/5] overflow-hidden border border-[#C9AD78]/40 bg-[#E9D9C5] p-3">
-                  <div className="h-full w-full overflow-hidden bg-[#E5D5C3]">
-                    <img
-                      src={card.image}
-                      alt={card.title}
-                      loading="lazy"
-                      className="postcard-card-image h-full w-full object-cover"
-                    />
-                  </div>
+        </article>
 
-                  <span className="absolute left-6 top-6 bg-[#FBF6EE]/95 px-3 py-2 text-[8px] uppercase tracking-[0.2em] text-[#6C0719]">
-                    {card.label}
-                  </span>
+      ))}
 
-                  <span className="absolute bottom-6 right-6 flex h-10 w-10 items-center justify-center rounded-full border border-[#FBF6EE]/70 bg-[#6C0719]/90 font-serif text-sm text-[#E5CCA0]">
-                    {card.number}
-                  </span>
-                </div>
+    </div>
 
-                <div className="flex items-start justify-between gap-4 pt-5">
-                  <div>
-                    <p className="text-[9px] uppercase tracking-[0.2em] text-[#A9875C]">
-                      {card.category}
-                    </p>
-                    <h3 className="mt-2 font-serif text-2xl text-[#6C0719]">
-                      {card.title}
-                    </h3>
-                    <p className="mt-3 text-sm leading-7 text-[#705C55]">
-                      {card.description}
-                    </p>
-                  </div>
-                  <span className="postcard-arrow mt-2 text-xl text-[#A9875C]">
-                    ↗
-                  </span>
-                </div>
-              </article>
-            ))}
-          </div>
-
-          <p className="mt-12 text-center text-xs italic text-[#8A746A]">
-            Collection artwork and availability can be updated as new designs
-            are introduced.
-          </p>
-        </div>
-      </section>
+  </div>
+</section>
 
       {/* WHY POSTCARDS */}
       <section className="px-6 py-24 md:px-12 md:py-32">
