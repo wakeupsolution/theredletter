@@ -703,7 +703,9 @@ export default function MailClubPage() {
                 )}
 
                 <Link
-                  href={`/contact?plan=${encodeURIComponent(plan.name)}`}
+                  href="https://user.theredletterclub.in/groceries"
+  target="_blank"
+  rel="noopener noreferrer"
                   className={`relative mt-9 flex items-center justify-center gap-4 border px-5 py-4 text-[10px] uppercase tracking-[2px] transition-all duration-500 ${
                     plan.featured
                       ? "border-[#C9AD78] text-[#FBF6EE] hover:bg-[#C9AD78] hover:text-[#6C0719]"
