@@ -17,7 +17,7 @@ export default function AboutSection() {
           <span className="h-px w-12 bg-[#B8975A]" />
 
           <p className="text-[10px] uppercase tracking-[5px] text-[#8B7148] sm:text-xs">
-            A little about us
+             about us
           </p>
         </div>
 
@@ -34,7 +34,7 @@ export default function AboutSection() {
             <h2 className="max-w-[650px] font-serif text-5xl font-normal leading-[1.12] tracking-[-2px] text-[#6E1423] sm:text-6xl md:text-7xl">
               Behind every
               <br />
-              little letter is
+              letter is
               <br />
               a little bit of
               <span className="ml-3 italic text-[#B8975A]">
@@ -49,7 +49,7 @@ export default function AboutSection() {
               <p>
                 I'm Preetha, a dentist by profession and a self-taught
                 artist by passion. I've always loved exploring different
-                art forms, making things by hand, and finding little
+                art forms, making things by hand, and finding 
                 ways to bring joy to everyday life.
               </p>
 
@@ -138,17 +138,13 @@ export default function AboutSection() {
               {/* DECORATIVE POSTAGE STAMP */}
               <div className="absolute -right-7 -top-8 flex h-24 w-24 rotate-12 items-center justify-center border border-dashed border-[#B8975A] bg-[#FBF6EE] shadow-lg sm:h-28 sm:w-28">
 
-                <div className="flex h-[85%] w-[85%] flex-col items-center justify-center border border-[#B8975A]/50">
-
-                  <span className="font-serif text-3xl text-[#6E1423]">
-                    R
-                  </span>
-
-                  <span className="mt-1 text-[7px] uppercase tracking-[2px] text-[#8B7148]">
-                    Made by Pree
-                  </span>
-
-                </div>
+                <div className="flex h-[85%] w-[85%] items-center justify-center border border-[#B8975A]/50">
+  <img
+    src="/color-logo.png"
+    alt="Logo"
+    className="h-auto w-[75%] max-h-[75%] object-contain"
+  />
+</div>
 
               </div>
 

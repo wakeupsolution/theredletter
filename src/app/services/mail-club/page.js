@@ -373,20 +373,9 @@ export default function MailClubPage() {
 
                 <div className="flex aspect-[4/5] flex-col items-center justify-center bg-[#F7EEDC] px-8 text-center">
 
-                  <p className="text-[9px] uppercase tracking-[4px] text-[#B8975A]">
-                    A little happiness
-                  </p>
+                 
 
-                  <div className="my-8 flex h-44 w-44 items-center justify-center rounded-full border border-[#C9AD78] bg-[#EBCFC9]/30">
-
-                    <div className="flex h-36 w-36 items-center justify-center rounded-full border border-[#C9AD78]/60">
-
-                      <span className="font-serif text-7xl italic text-[#6E1423]">
-                        R
-                      </span>
-
-                    </div>
-                  </div>
+                 
 
                   <h2 className="font-serif text-4xl text-[#6E1423]">
                     Happy Mail
@@ -396,7 +385,7 @@ export default function MailClubPage() {
 
                   <p className="max-w-[260px] font-serif text-base leading-7 text-[#49352C]">
                     A little art, a little story
-                    and a little something just for you.
+                    and something just for you.
                   </p>
 
                   <p className="mt-8 font-serif text-2xl italic text-[#6E1423]">

@@ -6,8 +6,6 @@ const artworks = [
     title: "A Little Bloom",
     category: "Botanical Collection",
     price: "199",
-    image:
-      "https://upload.wikimedia.org/wikipedia/commons/4/4b/Blue_flower_%28public_domain%29.jpg",
     description: "A little reminder that beautiful things take time.",
     tag: "BESTSELLER",
   },
@@ -16,8 +14,6 @@ const artworks = [
     title: "Quiet Moments",
     category: "Slow Living Collection",
     price: "199",
-    image:
-      "https://upload.wikimedia.org/wikipedia/commons/3/3c/Flowers%2C_images.jpg",
     description: "For the days when doing nothing is everything.",
     tag: "NEW",
   },
@@ -26,8 +22,6 @@ const artworks = [
     title: "Little Things",
     category: "Everyday Collection",
     price: "249",
-    image:
-      "https://upload.wikimedia.org/wikipedia/commons/2/2a/American_Wildflower_with_Pink_Blossoms_MET_DP808516.jpg",
     description: "Celebrating all the little things that make life special.",
     tag: "",
   },
@@ -36,8 +30,6 @@ const artworks = [
     title: "The Flower Garden",
     category: "Botanical Collection",
     price: "249",
-    image:
-      "https://upload.wikimedia.org/wikipedia/commons/9/98/The_moral_of_flowers_%28IA_moralflowers00heyr%29.pdf",
     description: "A little garden of colour, brought to paper.",
     tag: "",
   },
@@ -46,8 +38,6 @@ const artworks = [
     title: "Letters to You",
     category: "Letter Collection",
     price: "199",
-    image:
-      "https://upload.wikimedia.org/wikipedia/commons/0/0a/Calostemma_luteum.jpg",
     description: "A gentle celebration of handwritten words.",
     tag: "POPULAR",
   },
@@ -56,8 +46,6 @@ const artworks = [
     title: "Golden Hour",
     category: "Art Collection",
     price: "299",
-    image:
-      "https://upload.wikimedia.org/wikipedia/commons/5/5a/Purple_iris_flower.JPG",
     description: "A little warmth to brighten your favourite corner.",
     tag: "",
   },
@@ -87,7 +75,7 @@ const faqs = [
   {
     question: "Are the art prints original designs?",
     answer:
-      "The collection features artwork and designs created with love by Pree for The Red Letter Club.",
+      "The collection features artwork and designs created by Pree for The Red Letter Club.",
   },
   {
     question: "Can I frame the art prints?",
@@ -345,145 +333,213 @@ export default function ArtPrintsPage() {
           INTRODUCTION
       ===================================== */}
 
-      <section className="px-6 py-24 sm:px-12 lg:py-32">
 
-        <div className="mx-auto max-w-[850px] text-center">
+<section className="px-6 py-24 sm:px-12 lg:py-32">
+  <div className="mx-auto max-w-[850px] text-center">
 
-          <p className="mb-5 text-[10px] uppercase tracking-[5px] text-[#B8975A]">
-            Art for your little world
-          </p>
+    <p className="mb-5 text-[10px] uppercase tracking-[5px] text-[#B8975A]">
+      Art Prints
+    </p>
 
-          <h2 className="font-serif text-4xl leading-tight text-[#6E1423] sm:text-5xl md:text-6xl">
-            A little beauty
-            <br />
-            <span className="italic">for your everyday.</span>
-          </h2>
+    <h2 className="font-serif text-4xl leading-tight text-[#6E1423] sm:text-5xl md:text-6xl">
+      Art prints hold
+      <br />
+      <span className="italic">a special place in my heart.</span>
+    </h2>
 
-          <Divider />
+    <Divider />
 
-          <p className="font-serif text-lg leading-9 text-[#49352C]/80 sm:text-xl">
-            Sometimes, all it takes is a small piece of art to make
-            a space feel more like yours. Our art prints are created
-            to celebrate creativity, little moments and the beauty
-            of everyday life.
-          </p>
+    <p className="font-serif text-lg leading-9 text-[#49352C]/80 sm:text-xl">
+      Art prints hold a special place in my heart—turning my work into prints has always been a dream of mine. Each piece is available in the size noted in its description (A4, A5, or A6), so you can choose the fit that works best for your space. Whether you frame it for your wall or keep it as a collectible piece from an independent artist, it’s made to be lived with and treasured. Every art print is signed by the artist. Our collection features both digital and physical artworks turned into prints—please check the description of each piece to know more details.
+    </p>
 
-        </div>
-      </section>
+  </div>
+</section>
 
-      {/* =====================================
-          ART COLLECTION
-      ===================================== */}
+{/* =====================================
+    ART COLLECTION
+===================================== */}
 
-      <section
-        id="collection"
-        className="relative overflow-hidden bg-[#F2E8D0] px-6 py-24 sm:px-12 lg:py-32"
-      >
+<section
+  id="collection"
+  className="relative overflow-hidden bg-[#F2E8D0] px-6 py-24 sm:px-12 lg:py-32"
+>
+  {/* Decorative Background */}
+  <div className="pointer-events-none absolute -left-32 top-20 h-[400px] w-[400px] rounded-full border border-[#B8975A]/20" />
+  <div className="pointer-events-none absolute -right-32 bottom-10 h-[350px] w-[350px] rounded-full border border-[#B8975A]/20" />
 
-        <div className="pointer-events-none absolute -left-32 top-20 h-[400px] w-[400px] rounded-full border border-[#B8975A]/20" />
+  <div className="relative mx-auto max-w-[1250px]">
 
-        <div className="relative mx-auto max-w-[1350px]">
+    {/* Heading */}
+    <div className="mb-20 text-center">
 
-          <div className="mb-16 text-center">
+      <p className="mb-5 text-[10px] uppercase tracking-[5px] text-[#B8975A]">
+        Discover something lovely
+      </p>
 
-            <p className="mb-5 text-[10px] uppercase tracking-[5px] text-[#B8975A]">
-              Discover something lovely
-            </p>
+      <h2 className="font-serif text-4xl text-[#6E1423] sm:text-5xl md:text-6xl">
+        The art collection
+      </h2>
 
-            <h2 className="font-serif text-4xl text-[#6E1423] sm:text-5xl md:text-6xl">
-              The art collection
-            </h2>
+      <Divider />
 
-            <Divider />
+      <p className="mx-auto mt-5 max-w-xl font-serif text-base leading-8 text-[#49352C]/70 sm:text-lg">
+        Little artworks to collect, frame and treasure.
+      </p>
 
-            <p className="font-serif text-base text-[#49352C]/70 sm:text-lg">
-              Little artworks to collect, frame and treasure.
-            </p>
+    </div>
 
-          </div>
+    {/* Artwork Cards */}
+    <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
 
-          <div className="grid gap-8 sm:grid-cols-2 lg:grid-cols-3">
+      {artworks.map((artwork, index) => {
 
-            {artworks.map((artwork) => (
-              <article
-                key={artwork.id}
-                className="group relative border border-[#B8975A]/40 bg-[#FBF6EE] p-3 transition-all duration-700 hover:-translate-y-3 hover:shadow-[0_25px_45px_rgba(46,32,34,0.13)]"
+        const icons = [
+          // Flower
+          <svg viewBox="0 0 100 100" fill="none" className="h-16 w-16">
+            <path d="M50 48C32 38 37 17 50 20C63 17 68 38 50 48Z" stroke="currentColor" strokeWidth="1.5"/>
+            <path d="M50 48C32 58 15 46 23 35C28 25 43 31 50 48Z" stroke="currentColor" strokeWidth="1.5"/>
+            <path d="M50 48C68 58 85 46 77 35C72 25 57 31 50 48Z" stroke="currentColor" strokeWidth="1.5"/>
+            <path d="M50 48C40 65 51 82 62 74C73 65 63 53 50 48Z" stroke="currentColor" strokeWidth="1.5"/>
+            <path d="M50 48C60 65 49 82 38 74C27 65 37 53 50 48Z" stroke="currentColor" strokeWidth="1.5"/>
+            <circle cx="50" cy="48" r="5" fill="currentColor"/>
+            <path d="M50 76V94M50 84C37 74 28 83 34 90C40 94 47 89 50 84Z" stroke="currentColor" strokeWidth="1.5"/>
+          </svg>,
+
+          // Sun and Moon
+          <svg viewBox="0 0 100 100" fill="none" className="h-16 w-16">
+            <circle cx="50" cy="50" r="19" stroke="currentColor" strokeWidth="1.5"/>
+            <path d="M50 8V19M50 81V92M8 50H19M81 50H92M20 20L28 28M72 72L80 80M80 20L72 28M28 72L20 80" stroke="currentColor" strokeWidth="1.5"/>
+            <path d="M48 32C38 45 44 62 59 65C65 66 71 62 74 58C70 75 52 83 38 74C24 65 23 45 36 34C40 31 44 30 48 32Z" stroke="currentColor" strokeWidth="1.5"/>
+          </svg>,
+
+          // Leaves
+          <svg viewBox="0 0 100 100" fill="none" className="h-16 w-16">
+            <path d="M20 85C23 51 44 25 82 15C83 54 61 80 20 85Z" stroke="currentColor" strokeWidth="1.5"/>
+            <path d="M20 85C39 64 56 43 82 15M42 62L39 40M57 47L76 47M30 76L27 59" stroke="currentColor" strokeWidth="1.5"/>
+          </svg>,
+
+          // Garden
+          <svg viewBox="0 0 100 100" fill="none" className="h-16 w-16">
+            <path d="M50 80V47M50 65C30 64 24 48 27 38C42 39 50 50 50 65ZM50 58C67 56 76 42 73 30C57 33 50 44 50 58Z" stroke="currentColor" strokeWidth="1.5"/>
+            <circle cx="50" cy="24" r="8" stroke="currentColor" strokeWidth="1.5"/>
+            <circle cx="50" cy="10" r="5" stroke="currentColor" strokeWidth="1.5"/>
+            <circle cx="64" cy="24" r="5" stroke="currentColor" strokeWidth="1.5"/>
+            <circle cx="36" cy="24" r="5" stroke="currentColor" strokeWidth="1.5"/>
+            <path d="M35 80H65M42 88H58" stroke="currentColor" strokeWidth="1.5"/>
+          </svg>,
+
+          // Letter / Envelope
+          <svg viewBox="0 0 100 100" fill="none" className="h-16 w-16">
+            <rect x="14" y="27" width="72" height="49" rx="2" stroke="currentColor" strokeWidth="1.5"/>
+            <path d="M15 29L50 56L85 29M15 75L40 52M85 75L60 52" stroke="currentColor" strokeWidth="1.5"/>
+            <path d="M40 16H60M50 8V16" stroke="currentColor" strokeWidth="1.5"/>
+          </svg>,
+
+          // Golden Hour
+          <svg viewBox="0 0 100 100" fill="none" className="h-16 w-16">
+            <circle cx="50" cy="43" r="17" stroke="currentColor" strokeWidth="1.5"/>
+            <path d="M50 8V17M50 69V78M15 43H24M76 43H85M25 18L32 25M68 61L75 68M75 18L68 25M32 61L25 68" stroke="currentColor" strokeWidth="1.5"/>
+            <path d="M12 82H88M22 90H78" stroke="currentColor" strokeWidth="1.5"/>
+          </svg>,
+        ];
+
+        return (
+          <article
+            key={artwork.id}
+            className="group relative overflow-hidden border border-[#B8975A]/35 bg-[#FBF6EE] p-8 transition-all duration-500 hover:-translate-y-2 hover:border-[#B8975A] hover:shadow-[0_20px_45px_rgba(46,32,34,0.10)]"
+          >
+
+            {/* Top Row */}
+            <div className="flex items-center justify-between">
+
+              <span className="font-serif text-sm text-[#B8975A]">
+                No. {artwork.id}
+              </span>
+
+              {artwork.tag && (
+                <span className="border border-[#B8975A]/50 px-3 py-1.5 text-[8px] uppercase tracking-[2px] text-[#6E1423]">
+                  {artwork.tag}
+                </span>
+              )}
+
+            </div>
+
+            {/* SVG Icon Area */}
+            <div className="relative flex min-h-[190px] items-center justify-center">
+
+              <div className="absolute h-32 w-32 rounded-full border border-[#B8975A]/20 transition-all duration-700 group-hover:scale-125 group-hover:border-[#B8975A]/50" />
+
+              <div className="absolute h-24 w-24 rounded-full border border-[#B8975A]/20" />
+
+              <div className="relative text-[#8B7148] transition-all duration-700 group-hover:-translate-y-2 group-hover:scale-110">
+                {icons[index % icons.length]}
+              </div>
+
+            </div>
+
+            {/* Artwork Details */}
+            <div className="border-t border-[#B8975A]/30 pt-6">
+
+              <p className="text-[9px] uppercase tracking-[3px] text-[#B8975A]">
+                {artwork.category}
+              </p>
+
+              <div className="mt-3 flex items-center justify-between gap-3">
+
+                <h3 className="font-serif text-2xl text-[#6E1423]">
+                  {artwork.title}
+                </h3>
+
+                <span className="font-serif text-xl text-[#6E1423]">
+                  ₹{artwork.price}
+                </span>
+
+              </div>
+
+              <p className="mt-4 font-serif text-sm leading-7 text-[#49352C]/70">
+                {artwork.description}
+              </p>
+
+              <Link
+                href="/contact"
+                className="mt-7 inline-flex items-center gap-3 border-b border-[#B8975A] pb-2 text-[9px] uppercase tracking-[2px] text-[#6E1423] transition-all duration-300 hover:gap-5"
               >
+                Enquire about this print
+                <span>→</span>
+              </Link>
 
-                <div className="relative overflow-hidden bg-[#F2E8D0]">
+            </div>
 
-                  <div className="aspect-[4/5] overflow-hidden">
+          </article>
+        );
+      })}
 
-                    <img
-                      src={artwork.image}
-                      alt={artwork.title}
-                      loading="lazy"
-                      className="h-full w-full object-cover transition-transform duration-1000 group-hover:scale-110"
-                    />
+    </div>
 
-                  </div>
+    {/* Bottom Decoration */}
+    <div className="mt-16 flex items-center justify-center gap-5">
 
-                  {artwork.tag && (
-                    <span className="absolute left-4 top-4 bg-[#6C0719] px-4 py-2 text-[8px] uppercase tracking-[2px] text-[#FBF6EE]">
-                      {artwork.tag}
-                    </span>
-                  )}
+      <div className="h-px w-16 bg-[#B8975A]/50" />
 
-                  <div className="absolute inset-0 flex items-center justify-center bg-[#6C0719]/0 opacity-0 transition-all duration-500 group-hover:bg-[#6C0719]/20 group-hover:opacity-100">
-                    <span className="border border-white px-6 py-3 text-[9px] uppercase tracking-[2px] text-white">
-                      View artwork
-                    </span>
-                  </div>
+      <svg
+        viewBox="0 0 24 24"
+        fill="none"
+        className="h-5 w-5 text-[#B8975A]"
+      >
+        <path
+          d="M12 2C12 7 17 12 22 12C17 12 12 17 12 22C12 17 7 12 2 12C7 12 12 7 12 2Z"
+          stroke="currentColor"
+          strokeWidth="1"
+        />
+      </svg>
 
-                </div>
+      <div className="h-px w-16 bg-[#B8975A]/50" />
 
-                <div className="px-4 pb-5 pt-6">
+    </div>
 
-                  <p className="text-[9px] uppercase tracking-[3px] text-[#B8975A]">
-                    {artwork.category}
-                  </p>
-
-                  <div className="mt-3 flex items-center justify-between gap-3">
-
-                    <h3 className="font-serif text-2xl text-[#6E1423]">
-                      {artwork.title}
-                    </h3>
-
-                    <p className="font-serif text-xl text-[#6E1423]">
-                      ₹{artwork.price}
-                    </p>
-
-                  </div>
-
-                  <p className="mt-3 font-serif text-sm leading-7 text-[#49352C]/70">
-                    {artwork.description}
-                  </p>
-
-                  <Link
-                    href="/contact"
-                    className="group/link mt-6 inline-flex items-center gap-3 border-b border-[#B8975A] pb-2 text-[9px] uppercase tracking-[2px] text-[#6E1423]"
-                  >
-                    Enquire about this print
-
-                    <span className="transition-transform duration-300 group-hover/link:translate-x-2">
-                      →
-                    </span>
-                  </Link>
-
-                </div>
-
-              </article>
-            ))}
-
-          </div>
-
-          <p className="mt-12 text-center font-serif text-sm italic text-[#8B7148]">
-            Every print begins with a little idea and a lot of love.
-          </p>
-
-        </div>
-      </section>
-
+  </div>
+</section>
       {/* =====================================
           WHY OUR PRINTS
       ===================================== */}
@@ -552,14 +608,12 @@ export default function ArtPrintsPage() {
           <div>
 
             <p className="mb-6 text-[10px] uppercase tracking-[5px] text-[#C9AD78]">
-              A thoughtful little gift
+              A thoughtful gift
             </p>
 
             <h2 className="font-serif text-4xl leading-tight text-[#FBF6EE] sm:text-5xl md:text-6xl">
-              Give someone
-              <br />
-              a little
-              <br />
+              Give someone a 
+           <br/>
               <span className="italic text-[#D9BE88]">
                 piece of art.
               </span>
@@ -595,9 +649,6 @@ export default function ArtPrintsPage() {
                     ❀
                   </span>
 
-                  <h3 className="mt-6 font-serif text-3xl italic text-[#6E1423]">
-                    Just because.
-                  </h3>
 
                   <p className="mt-4 text-[9px] uppercase tracking-[4px] text-[#B8975A]">
                     A little gift from the heart
@@ -625,7 +676,7 @@ export default function ArtPrintsPage() {
           <div className="mb-14 text-center">
 
             <p className="mb-5 text-[10px] uppercase tracking-[5px] text-[#B8975A]">
-              A few little answers
+              A few answers
             </p>
 
             <h2 className="font-serif text-4xl text-[#6E1423] sm:text-5xl">
@@ -675,9 +726,7 @@ export default function ArtPrintsPage() {
 
         <div className="relative z-10 mx-auto max-w-[800px]">
 
-          <p className="mb-6 text-[10px] uppercase tracking-[5px] text-[#C9AD78]">
-            Find your favourite little print
-          </p>
+          
 
           <h2 className="font-serif text-4xl leading-tight text-[#FBF6EE] sm:text-5xl md:text-6xl">
             Make room for
@@ -688,7 +737,7 @@ export default function ArtPrintsPage() {
           </h2>
 
           <p className="mx-auto mt-8 max-w-xl font-serif text-lg leading-9 text-[#FBF6EE]/75">
-            Bring home a little piece of creativity.
+            Bring home a piece of creativity.
             Find an artwork that feels like you.
           </p>
 
