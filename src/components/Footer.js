@@ -90,7 +90,7 @@ export default function Footer() {
             </p>
 
             <Link
-              href="https://user.theredletterclub.in/"
+              href="https://user.theredletterclub.in/groceries"
   target="_blank"
   rel="noopener noreferrer"
               className="inline-flex items-center gap-3 border border-[#6E1423] bg-[#6E1423] px-5 py-3 text-xs tracking-wide text-[#FBF6EE] transition-all duration-300 hover:bg-transparent hover:text-[#6E1423]"

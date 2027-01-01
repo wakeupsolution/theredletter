@@ -411,7 +411,7 @@ export default function Header() {
               {/* JOIN MAIL CLUB BUTTON */}
 
               <Link
-                  href="https://user.theredletterclub.in/"
+                  href="https://user.theredletterclub.in/groceries"
   target="_blank"
   rel="noopener noreferrer"
                 className={`
@@ -656,7 +656,7 @@ export default function Header() {
           {/* MOBILE JOIN MAIL CLUB BUTTON */}
 
           <Link
-             href="https://user.theredletterclub.in/"
+             href="https://user.theredletterclub.in/groceries"
   target="_blank"
   rel="noopener noreferrer"
             onClick={closeMenu}
