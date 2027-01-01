@@ -411,7 +411,9 @@ export default function Header() {
               {/* JOIN MAIL CLUB BUTTON */}
 
               <Link
-                href="/services/mail-club"
+                  href="https://user.theredletterclub.in/"
+  target="_blank"
+  rel="noopener noreferrer"
                 className={`
                   group relative flex items-center gap-3
                   overflow-hidden border
@@ -654,7 +656,9 @@ export default function Header() {
           {/* MOBILE JOIN MAIL CLUB BUTTON */}
 
           <Link
-            href="/services/mail-club"
+             href="https://user.theredletterclub.in/"
+  target="_blank"
+  rel="noopener noreferrer"
             onClick={closeMenu}
             className="
               mt-3 flex items-center

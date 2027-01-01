@@ -566,7 +566,9 @@ export default function AboutPage() {
           </p>
 
           <Link
-            href="/services/mail-club"
+            href="https://user.theredletterclub.in/"
+  target="_blank"
+  rel="noopener noreferrer"
             className="group mt-10 inline-flex items-center gap-5 border border-[#C9AD78] px-9 py-5 text-[10px] uppercase tracking-[2px] text-[#FBF6EE] transition-all duration-500 hover:bg-[#C9AD78] hover:text-[#6C0719]"
           >
             Join the Mail Club

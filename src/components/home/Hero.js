@@ -52,7 +52,9 @@ export default function Hero() {
           <div className="mt-10 flex animate-[heroReveal_1s_ease-out_0.5s_both] flex-wrap items-center gap-5">
 
             <Link
-              href="/services/mail-club"
+         href="https://user.theredletterclub.in"
+  target="_blank"
+  rel="noopener noreferrer"
               className="group flex items-center gap-5 rounded-sm border border-[#D6B56F] bg-[#FBF0D8] px-8 py-5 text-sm font-medium tracking-wide text-[#6E1423] transition-all duration-500 hover:bg-[#D6B56F]"
             >
               Join the Mail Club
