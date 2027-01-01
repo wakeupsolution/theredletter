@@ -1,4 +1,4 @@
-const BASE_URL = "https://theredletterclub.com";
+const BASE_URL = "https://theredletterclub.in";
 
 export default function sitemap() {
   const routes = [
